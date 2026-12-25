@@ -1,4 +1,4 @@
-name = "Next"
+name = "next"
 main = "_worker.js"
 compatibility_date = "2026-12-25"
 keep_vars = true
