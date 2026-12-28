@@ -1,0 +1,23 @@
+# 將併發從 30 提高到 60（可選）
+concurrent: 60
+# 將超時從 3000 縮短到 2500（可選）
+timeout: 2500
+
+# 關閉下載測速，僅驗證連通性與真實落地國家 IP
+min-speed: 0
+download-timeout: 0
+
+# 開啟節點重新命名（會根據真實出口 IP 自動在名稱前加上國旗與國家代碼，如 🇯🇵JP）
+rename-node: true
+
+# 僅保留真實落地國家為日本 (JP) 的節點
+filter:
+  - "JP"
+
+# 你的原始訂閱來源網址
+sub-urls:
+  - https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/merged.txt
+
+# 輸出到本地目錄
+save-method: local
+output-dir: ./output
