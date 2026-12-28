@@ -1,0 +1,199 @@
+name: Filter JP Nodes
+
+on:
+  schedule:
+    # 每天 UTC 00:15（台北/北京時間 08:15）自動執行一次
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  filter-nodes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Download latest subs-check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release download --repo beck-8/subs-check --pattern "*Linux_x86_64.tar.gz" -O subs-check.tar.gz
+          tar -xzf subs-check.tar.gz
+          chmod +x subs-check
+
+      - name: Run Country Check (Single Run)
+        run: |
+          ./subs-check -f config.yaml | tee run.log &
+          PID=$!
+          while kill -0 $PID 2>/dev/null; do
+            if grep -q "检测完成" run.log; then
+              sleep 3
+              kill $PID 2>/dev/null || true
+              break
+            fi
+            sleep 2
+          done
+
+      - name: Convert YAML to V2Ray TXT
+        run: |
+          pip install -q pyyaml
+          python3 - << 'EOF'
+          import yaml, json, base64, urllib.parse, os
+
+          if not os.path.exists("./output/all.yaml"):
+              open("jp_nodes.txt", "w").close()
+              exit(0)
+
+          with open("./output/all.yaml", "r", encoding="utf-8") as f:
+              data = yaml.safe_load(f)
+
+          proxies = data.get("proxies", []) if data else []
+          links = []
+
+          for p in proxies:
+              t = p.get("type")
+              name = urllib.parse.quote(str(p.get("name", "")))
+              server = p.get("server")
+              port = p.get("port")
+              if not server or not port:
+                  continue
+
+              if t == "vmess":
+                  ws_opts = p.get("ws-opts", {})
+                  host = ws_opts.get("headers", {}).get("Host", "") if isinstance(ws_opts.get("headers"), dict) else ""
+                  obj = {
+                      "v": "2",
+                      "ps": str(p.get("name", "")),
+                      "add": str(server),
+                      "port": str(port),
+                      "id": str(p.get("uuid", "")),
+                      "aid": str(p.get("alterId", 0)),
+                      "scy": str(p.get("cipher", "auto")),
+                      "net": str(p.get("network", "tcp")),
+                      "type": "none",
+                      "host": host,
+                      "path": str(ws_opts.get("path", "")),
+                      "tls": "tls" if p.get("tls") else "",
+                      "sni": str(p.get("servername", ""))
+                  }
+                  b64 = base64.b64encode(json.dumps(obj, separators=(',', ':')).encode()).decode()
+                  links.append(f"vmess://{b64}")
+
+              elif t == "vless":
+                  params = {"encryption": "none", "type": p.get("network", "tcp")}
+                  if p.get("flow"):
+                      params["flow"] = p["flow"]
+                  if p.get("reality-opts"):
+                      params["security"] = "reality"
+                      params["pbk"] = p["reality-opts"].get("public-key", "")
+                      params["sid"] = p["reality-opts"].get("short-id", "")
+                  elif p.get("tls"):
+                      params["security"] = "tls"
+                  else:
+                      params["security"] = "none"
+                  if p.get("servername"):
+                      params["sni"] = p["servername"]
+                  if p.get("client-fingerprint"):
+                      params["fp"] = p["client-fingerprint"]
+                  if p.get("network") == "ws":
+                      ws_opts = p.get("ws-opts", {})
+                      params["path"] = ws_opts.get("path", "/")
+                      headers = ws_opts.get("headers", {})
+                      if isinstance(headers, dict) and headers.get("Host"):
+                          params["host"] = headers["Host"]
+                  elif p.get("network") == "grpc":
+                      grpc_opts = p.get("grpc-opts", {})
+                      params["serviceName"] = grpc_opts.get("grpc-service-name", "")
+                  q = urllib.parse.urlencode(params)
+                  links.append(f"vless://{p.get('uuid')}@{server}:{port}?{q}#{name}")
+
+              elif t == "ss":
+                  userinfo = base64.b64encode(f"{p.get('cipher')}:{p.get('password')}".encode()).decode()
+                  links.append(f"ss://{userinfo}@{server}:{port}#{name}")
+
+              elif t == "trojan":
+                  params = {"security": "tls", "type": p.get("network", "tcp")}
+                  if p.get("sni"):
+                      params["sni"] = p["sni"]
+                  if p.get("skip-cert-verify"):
+                      params["allowInsecure"] = "1"
+                  if p.get("network") == "ws":
+                      ws_opts = p.get("ws-opts", {})
+                      params["path"] = ws_opts.get("path", "/")
+                      headers = ws_opts.get("headers", {})
+                      if isinstance(headers, dict) and headers.get("Host"):
+                          params["host"] = headers["Host"]
+                  q = urllib.parse.urlencode(params)
+                  links.append(f"trojan://{urllib.parse.quote(str(p.get('password')))}@{server}:{port}?{q}#{name}")
+
+              elif t == "hysteria":
+                  params = {}
+                  if p.get("auth-str"):
+                      params["auth"] = p["auth-str"]
+                  elif p.get("auth_str"):
+                      params["auth"] = p["auth_str"]
+                  if p.get("up"):
+                      params["upmbps"] = str(p["up"]).replace(" Mbps", "").strip()
+                  if p.get("down"):
+                      params["downmbps"] = str(p["down"]).replace(" Mbps", "").strip()
+                  if p.get("protocol"):
+                      params["protocol"] = p["protocol"]
+                  if p.get("obfs"):
+                      params["obfsParam"] = p["obfs"]
+                  if p.get("sni"):
+                      params["peer"] = p["sni"]
+                  if p.get("skip-cert-verify"):
+                      params["insecure"] = "1"
+                  alpn = p.get("alpn")
+                  if isinstance(alpn, list) and alpn:
+                      params["alpn"] = ",".join(alpn)
+                  q = urllib.parse.urlencode(params)
+                  links.append(f"hysteria://{server}:{port}?{q}#{name}")
+
+              elif t == "hysteria2":
+                  params = {}
+                  if p.get("sni"):
+                      params["sni"] = p["sni"]
+                  if p.get("skip-cert-verify"):
+                      params["insecure"] = "1"
+                  if p.get("obfs"):
+                      params["obfs"] = p["obfs"]
+                      params["obfs-password"] = p.get("obfs-password", "")
+                  q = urllib.parse.urlencode(params)
+                  pwd = urllib.parse.quote(str(p.get("password", "")))
+                  links.append(f"hysteria2://{pwd}@{server}:{port}?{q}#{name}")
+
+              elif t == "wireguard":
+                  params = {}
+                  if p.get("public-key"):
+                      params["publickey"] = p["public-key"]
+                  if p.get("ip"):
+                      ip_val = p["ip"]
+                      if p.get("ipv6"):
+                          ip_val = f"{ip_val},{p['ipv6']}"
+                      params["address"] = ip_val
+                  if p.get("mtu"):
+                      params["mtu"] = p["mtu"]
+                  reserved = p.get("reserved")
+                  if isinstance(reserved, list):
+                      params["reserved"] = ",".join(str(x) for x in reserved)
+                  q = urllib.parse.urlencode(params)
+                  priv = urllib.parse.quote(str(p.get("private-key", "")))
+                  links.append(f"wireguard://{priv}@{server}:{port}?{q}#{name}")
+
+          with open("jp_nodes.txt", "w", encoding="utf-8") as f:
+              f.write("\n".join(links))
+          print(f"成功轉換 {len(links)} 個純文字日本節點至 jp_nodes.txt")
+          EOF
+          rm -rf ./output subs-check subs-check.tar.gz run.log
+
+      - name: Commit and Push Result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add jp_nodes.txt
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update JP nodes" && git push)
