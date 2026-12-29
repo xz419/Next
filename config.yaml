@@ -8,7 +8,7 @@ min-speed: 0
 download-timeout: 0
 
 # 開啟節點重新命名（會根據真實出口 IP 自動在名稱前加上國旗與國家代碼，如 🇯🇵JP）
-rename-node: true
+rename-node: false
 
 # 僅保留真實落地國家為日本 (JP) 的節點
 filter:
