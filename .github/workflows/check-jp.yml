@@ -3,7 +3,7 @@ name: Filter JP Nodes
 on:
   schedule:
     # 避開整點/整刻高峰，改為冷門時間 UTC 00:23（台北/北京 08:23，東京 09:23）
-    - cron: '23 12 * * *'
+    - cron: '23 17 * * *'
   workflow_dispatch:
 
 permissions:
