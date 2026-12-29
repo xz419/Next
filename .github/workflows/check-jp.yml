@@ -3,7 +3,7 @@ name: Filter JP Nodes
 on:
   schedule:
     # 避開整點/整刻高峰，改為冷門時間 UTC 00:23（台北/北京 08:23，東京 09:23）
-    - cron: '23 0 * * *'
+    - cron: '23 12 * * *'
   workflow_dispatch:
 
 permissions:
@@ -72,6 +72,9 @@ jobs:
                   ws_opts = p.get("ws-opts", {}) or {}
                   headers = ws_opts.get("headers", {})
                   host = headers.get("Host", "") if isinstance(headers, dict) else ""
+                  net = str(p.get("network", "tcp")).lower()
+                  if net == "raw":
+                      net = "tcp"
                   obj = {
                       "v": "2",
                       "ps": str(p.get("name", "")),
@@ -80,7 +83,7 @@ jobs:
                       "id": str(p.get("uuid", "")),
                       "aid": str(p.get("alterId", 0)),
                       "scy": str(p.get("cipher", "auto")),
-                      "net": str(p.get("network", "tcp")),
+                      "net": net,
                       "type": "none",
                       "host": host,
                       "path": str(ws_opts.get("path", "")),
@@ -91,7 +94,9 @@ jobs:
                   links.append(f"vmess://{b64}")
 
               elif t == "vless":
-                  net = p.get("network", "tcp")
+                  net = str(p.get("network", "tcp")).lower()
+                  if net == "raw":
+                      net = "tcp"
                   params = {"encryption": "none", "type": net}
                   if p.get("flow"):
                       params["flow"] = p["flow"]
@@ -131,7 +136,9 @@ jobs:
                   links.append(f"ss://{userinfo}@{server}:{port}#{name}")
 
               elif t == "trojan":
-                  net = p.get("network", "tcp")
+                  net = str(p.get("network", "tcp")).lower()
+                  if net == "raw":
+                      net = "tcp"
                   params = {"security": "tls", "type": net}
                   if p.get("sni"):
                       params["sni"] = p["sni"]
