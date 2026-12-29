@@ -1,23 +1,40 @@
-# 將併發從 30 提高到 60（可選）
+# 并发数（GitHub Actions 环境下建议 60~100）
 concurrent: 60
-# 將超時從 3000 縮短到 2500（可選）
+
+# 节点连通性检测超时时间（毫秒）
 timeout: 2500
 
-# 關閉下載測速，僅驗證連通性與真實落地國家 IP
+# 关闭带宽下载测速，仅验证连通性与真实出口 IP（设为 0 可大幅缩短 Action 运行时间）
 min-speed: 0
 download-timeout: 0
 
-# 開啟節點重新命名（會根據真實出口 IP 自動在名稱前加上國旗與國家代碼，如 🇯🇵JP）
-rename-node: false
+# 开启节点重命名（必须为 true：会实测真实出口 IP 并加上 🇯🇵JP 前缀，后续 filter 才能精准识别真日本节点）
+rename-node: true
 
-# 僅保留真實落地國家為日本 (JP) 的節點
+# 正则过滤规则：仅保留重命名后带有 JP 标识的真实日本落地节点
 filter:
   - "JP"
 
-# 你的原始訂閱來源網址
+# 关闭流媒体解锁检测以加快速度（如需检测 OpenAI/Netflix 可改为 true 并取消下方 platforms 注释）
+media-check: false
+# media-check-timeout: 5
+# platforms:
+#   - openai
+#   - netflix
+#   - disney
+#   - youtube
+
+# 关闭 Web 控制面板与内置 Sub-Store（GitHub Actions 单次运行无需启动常驻服务，避免端口占用或延迟退出）
+enable-web-ui: false
+sub-store-port: ""
+
+# 不保留历史快照
+keep-days: 0
+
+# 你的原始订阅来源网址
 sub-urls:
   - https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/merged.txt
 
-# 輸出到本地目錄
+# 输出到本地目录（与 check-jp.yml 中的 ./output/all.yaml 对应）
 save-method: local
 output-dir: ./output
