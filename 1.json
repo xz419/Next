@@ -1,7 +1,7 @@
 {
-  "spider": "https://ghproxy.net/https://raw.githubusercontent.com/niubihu1/tvbox/main/jar/easy12.28.png;md5;590b2444b4054d9341847dcc5647b8fd",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/niubihu1/tvbox/main/jar/easy12.28.png;md5;590b2444b4054d9341847dcc5647b8fd",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
-  "logo": "https://ghproxy.net/https://raw.githubusercontent.com/niubihu1/tvbox/main/logo.png",
+  "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/niubihu1/tvbox/main/logo.png",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "sites": [
     {
@@ -290,7 +290,7 @@
       "key": "Easy-EmbyJS",
       "name": "简易 | Emby免扫4K",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/Emby-Easy.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/Emby-Easy.js",
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
@@ -300,8 +300,8 @@
       "key": "腾讯视频",
       "name": "🐧企鹅 | 官方",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E8%85%BE%E8%AE%AF.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E8%85%BE%E8%AE%AF.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -310,8 +310,8 @@
       "key": "爱奇艺视频",
       "name": "🥝猕猴桃 | 官方",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E7%88%B1%E5%A5%87%E8%89%BA.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E7%88%B1%E5%A5%87%E8%89%BA.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -320,8 +320,8 @@
       "key": "优酷视频",
       "name": "🩳优裤 | 官方",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E4%BC%98%E9%85%B7.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E4%BC%98%E9%85%B7.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -330,8 +330,8 @@
       "key": "芒果视频",
       "name": "🥭芒果 | 官方",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E8%8A%92%E6%9E%9C.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E8%8A%92%E6%9E%9C.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -340,8 +340,8 @@
       "key": "哔哩哔哩",
       "name": "📺️B站 | 官方",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/B%E7%AB%99.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/B%E7%AB%99.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -359,7 +359,7 @@
       "key": "新影视",
       "name": "新映 | 影视",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E6%96%B0%E5%BD%B1%E8%A7%86.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E6%96%B0%E5%BD%B1%E8%A7%86.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -369,7 +369,7 @@
       "key": "VIP兔",
       "name": "贵宾兔 | 影视",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/VIP%E5%85%94.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/VIP%E5%85%94.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -379,7 +379,7 @@
       "key": "可可影视",
       "name": "可可豆 | 影视",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -389,7 +389,7 @@
       "key": "FreeOK",
       "name": "自由通 | 影视",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/FreeOK.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/FreeOK.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -621,7 +621,7 @@
       "key": "央视PY",
       "name": "央视 | 栏目",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E5%A4%AE%E8%A7%86.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E5%A4%AE%E8%A7%86.py",
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
@@ -653,7 +653,7 @@
       "key": "裤佬枫叶影视",
       "name": "👖裤佬丨枫叶丨影视",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/fy.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/fy.py",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -682,8 +682,8 @@
       "key": "Anime1",
       "name": "A1｜ 动漫",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/maccms2023/tvbox/refs/heads/main/lib/ec67b9045d393737f073d2c9365533f0.js",
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/maccms2023/tvbox/refs/heads/main/lib/Anime1.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maccms2023/tvbox/refs/heads/main/lib/ec67b9045d393737f073d2c9365533f0.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/maccms2023/tvbox/refs/heads/main/lib/Anime1.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -966,7 +966,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "https://ghproxy.net/https://github.com/YuanHsing/freed/raw/master/TVBox/MaooXP/yinghua2.json",
+      "ext": "https://gh-proxy.com/https://github.com/YuanHsing/freed/raw/master/TVBox/MaooXP/yinghua2.json",
       "changeable": 1
     },
     {
@@ -1129,7 +1129,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/app%E5%BD%B1%E9%99%A2.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/app%E5%BD%B1%E9%99%A2.json",
       "changeable": 1
     },
     {
@@ -1182,7 +1182,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghproxy.net/https://github.com/YuanHsing/freed/raw/master/TVBox/MaooXP/tvci.json",
+      "ext": "https://gh-proxy.com/https://github.com/YuanHsing/freed/raw/master/TVBox/MaooXP/tvci.json",
       "changeable": 1
     },
     {
@@ -1193,7 +1193,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghproxy.net/https://github.com/YuanHsing/freed/raw/master/TVBox/MaooXP/lkvod.json",
+      "ext": "https://gh-proxy.com/https://github.com/YuanHsing/freed/raw/master/TVBox/MaooXP/lkvod.json",
       "changeable": 1
     },
     {
@@ -2524,7 +2524,7 @@
       "key": "世界听书",
       "name": "寰宇 | 听书",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E4%B8%96%E7%95%8C%E5%90%AC%E4%B9%A6.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E4%B8%96%E7%95%8C%E5%90%AC%E4%B9%A6.py",
       "searchable": 1,
       "quickSearch": 0,
       "changeable": 0,
@@ -2689,7 +2689,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E5%B0%91%E5%84%BF%E6%95%99%E8%82%B2.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E5%B0%91%E5%84%BF%E6%95%99%E8%82%B2.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -2706,7 +2706,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E5%B0%8F%E5%AD%A6%E8%AF%BE%E5%A0%82.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E5%B0%8F%E5%AD%A6%E8%AF%BE%E5%A0%82.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -2723,7 +2723,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E5%88%9D%E4%B8%AD%E8%AF%BE%E5%A0%82.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E5%88%9D%E4%B8%AD%E8%AF%BE%E5%A0%82.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -2740,7 +2740,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://ghproxy.net/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E9%AB%98%E4%B8%AD%E8%AF%BE%E5%A0%82.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E9%AB%98%E4%B8%AD%E8%AF%BE%E5%A0%82.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -2882,7 +2882,7 @@
       "key": "听书网",
       "name": "听书网",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/%E5%90%AC%E4%B9%A6%E7%BD%91456.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/%E5%90%AC%E4%B9%A6%E7%BD%91456.py",
       "searchable": 1,
       "quickSearch": 0,
       "changeable": 0
@@ -2902,7 +2902,7 @@
     {
       "name": "🐯牛虎 ┃ 官方综合",
       "type": 0,
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt",
       "playerType": 1,
       "ua": "okhttp/3.15",
       "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
