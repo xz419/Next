@@ -1,9 +1,9 @@
-name: Sync and Replace TVBox Config
+name: Replace TVBox Config
 
 on:
   schedule:
     # 每 6 小時自動執行一次 (UTC時間)
-    - cron: '0 */23* * *'
+    - cron: '0 */23 * * *'
   workflow_dispatch: # 允許手動點擊執行
 
 jobs:
