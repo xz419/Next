@@ -23,7 +23,7 @@ jobs:
           
           # 確認下載成功且檔案不為空，將 gh-proxy.org 替換為 ghproxy.net
           if [ -s raw_1.json ]; then
-            sed 's|https://gh-proxy.org|https://ghproxy.net|g' raw_1.json > 1.json
+            sed 's|https://gh-proxy.org|https://gh-proxy.com|g' raw_1.json > 1.json
             rm raw_1.json
           else
             echo "下載原始檔案失敗"
