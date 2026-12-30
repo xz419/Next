@@ -3,6 +3,11 @@ main = "_worker.js"
 compatibility_date = "2026-12-25"
 keep_vars = true
 
-#[[kv_namespaces]]
-#binding = "K"			#KV绑定名默认不可修改
-#id = "1111"				#KV数据库id
+# 关闭自带的 *.workers.dev 域名和预览 URL
+workers_dev = false
+preview_urls = false
+
+# 绑定 KV 命名空间（已按你的要求设置：变量名 K，ID 1111）
+[[kv_namespaces]]
+binding = "K"
+id = "1111"
