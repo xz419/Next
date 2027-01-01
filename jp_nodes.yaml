@@ -1,7 +1,7 @@
 proxies:
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_94"
+      name: "\U0001F1EF\U0001F1F5JP_104"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -13,7 +13,7 @@ proxies:
       up: ""
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_95"
+      name: "\U0001F1EF\U0001F1F5JP_105"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -25,7 +25,7 @@ proxies:
       up: ""
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_96"
+      name: "\U0001F1EF\U0001F1F5JP_106"
       network: tcp
       port: 1270
       server: 82.47.148.26
@@ -38,7 +38,7 @@ proxies:
       xudp: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_97"
+      name: "\U0001F1EF\U0001F1F5JP_107"
       network: tcp
       port: 1270
       server: 136.176.200.17
@@ -51,7 +51,7 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_98"
+      name: "\U0001F1EF\U0001F1F5JP_108"
       network: tcp
       port: "52014"
       reality-opts:
@@ -64,9 +64,25 @@ proxies:
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EF\U0001F1F5JP_109"
+      network: tcp
+      port: "2053"
+      reality-opts:
+        public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+        short-id: 4cec9735d61bb53e
+      server: 129.225.216.246
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
+      xudp: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_99"
+      name: "\U0001F1EF\U0001F1F5JP_110"
       network: tcp
       port: 11371
       server: 136.176.200.6
@@ -79,7 +95,7 @@ proxies:
       xudp: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_100"
+      name: "\U0001F1EF\U0001F1F5JP_111"
       network: tcp
       port: 1270
       server: 82.47.148.35
@@ -92,7 +108,7 @@ proxies:
       xudp: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_101"
+      name: "\U0001F1EF\U0001F1F5JP_112"
       network: tcp
       port: 11371
       server: 82.47.148.6
@@ -105,7 +121,7 @@ proxies:
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_102"
+      name: "\U0001F1EF\U0001F1F5JP_113"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -115,21 +131,9 @@ proxies:
       sni: off%25252525252cjp
       type: hysteria2
       up: ""
-    - down: ""
-      fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_103"
-      obfs: ""
-      obfs-password: ""
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      port: "8443"
-      server: 8.211.175.236
-      skip-cert-verify: true
-      sni: 8.211.175.236
-      type: hysteria2
-      up: ""
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_104"
+      name: "\U0001F1EF\U0001F1F5JP_114"
       network: ws
       port: 8880
       server: 161.33.20.255
@@ -143,9 +147,25 @@ proxies:
             Host: 161.33.20.255
         path: /e0856508-d693-450a-a099-455091dc4f25-vm
       xudp: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1EF\U0001F1F5JP_115"
+      network: ws
+      port: 80
+      server: 8.211.163.140
+      skip-cert-verify: false
+      tls: false
+      type: vmess
+      udp: true
+      uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+      ws-opts:
+        headers:
+            Host: realname.chinatelecomhk.com
+        path: /spn.html
+      xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_105"
+      name: "\U0001F1EF\U0001F1F5JP_116"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -157,7 +177,7 @@ proxies:
       up: ""
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_106"
+      name: "\U0001F1EF\U0001F1F5JP_117"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -167,16 +187,48 @@ proxies:
       sni: bing.com%2cjp
       type: hysteria2
       up: ""
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1EF\U0001F1F5JP_118"
+      network: ws
+      port: 80
+      server: 168.138.43.75
+      skip-cert-verify: false
+      tls: false
+      type: vmess
+      udp: true
+      uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+      ws-opts:
+        headers:
+            Host: jp01.a0a.xyz
+        path: /cctv13.m3u8
+      xudp: true
     - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_107"
+      name: "\U0001F1EF\U0001F1F5JP_119"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: "19999"
       server: 163.8.44.9
       type: ss
       udp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EF\U0001F1F5JP_120"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+        short-id: bd6f67b6b2152b45
+      server: 31.76.91.98
+      servername: fuji.etherhub.cc
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+      xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_108"
+      name: "\U0001F1EF\U0001F1F5JP_121"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -186,16 +238,9 @@ proxies:
       sni: 129.225.181.46%25252cjp%25252cjp
       type: hysteria2
       up: ""
-    - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_109"
-      password: "123456"
-      port: "5555"
-      server: 47.91.18.202
-      type: ss
-      udp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_110"
+      name: "\U0001F1EF\U0001F1F5JP_122"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -207,7 +252,7 @@ proxies:
       up: ""
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_111"
+      name: "\U0001F1EF\U0001F1F5JP_123"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -219,7 +264,7 @@ proxies:
       up: ""
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_112"
+      name: "\U0001F1EF\U0001F1F5JP_124"
       network: tcp
       port: 1270
       server: 82.47.148.17
@@ -231,7 +276,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       xudp: true
     - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_113"
+      name: "\U0001F1EF\U0001F1F5JP_125"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: "19999"
       server: 82.47.148.27
@@ -239,7 +284,7 @@ proxies:
       udp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_114"
+      name: "\U0001F1EF\U0001F1F5JP_126"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -251,7 +296,7 @@ proxies:
       up: ""
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_115"
+      name: "\U0001F1EF\U0001F1F5JP_127"
       network: raw
       port: 11371
       server: 136.176.200.15
@@ -264,7 +309,7 @@ proxies:
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_116"
+      name: "\U0001F1EF\U0001F1F5JP_128"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -276,7 +321,7 @@ proxies:
       up: ""
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_117"
+      name: "\U0001F1EF\U0001F1F5JP_129"
       network: tcp
       port: 1270
       server: 136.176.200.8
@@ -290,7 +335,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_118"
+      name: "\U0001F1EF\U0001F1F5JP_130"
       network: tcp
       port: "52014"
       reality-opts:
@@ -305,7 +350,7 @@ proxies:
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_119"
+      name: "\U0001F1EF\U0001F1F5JP_131"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -315,9 +360,16 @@ proxies:
       sni: bing.com%252525252cjp
       type: hysteria2
       up: ""
+    - cipher: aes-256-gcm
+      name: "\U0001F1EF\U0001F1F5JP_132"
+      password: "123456"
+      port: "5555"
+      server: 8.211.132.94
+      type: ss
+      udp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_120"
+      name: "\U0001F1EF\U0001F1F5JP_133"
       network: tcp
       port: "443"
       reality-opts:
@@ -333,7 +385,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_121"
+      name: "\U0001F1EF\U0001F1F5JP_134"
       network: tcp
       port: "52014"
       reality-opts:
@@ -348,7 +400,7 @@ proxies:
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_122"
+      name: "\U0001F1EF\U0001F1F5JP_135"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -360,7 +412,7 @@ proxies:
       up: ""
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_123"
+      name: "\U0001F1EF\U0001F1F5JP_136"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -372,7 +424,7 @@ proxies:
       up: ""
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_124"
+      name: "\U0001F1EF\U0001F1F5JP_137"
       network: tcp
       port: 1270
       server: 163.8.44.8
@@ -385,7 +437,7 @@ proxies:
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_125"
+      name: "\U0001F1EF\U0001F1F5JP_138"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -395,9 +447,21 @@ proxies:
       sni: bing.com%2cjp%2cjp
       type: hysteria2
       up: ""
+    - down: ""
+      fingerprint: ""
+      name: "\U0001F1EF\U0001F1F5JP_139"
+      obfs: ""
+      obfs-password: ""
+      password: u63SxILNwtrQZ7Y1ZrFaZfsA
+      port: "8443"
+      server: 8.211.175.236
+      skip-cert-verify: true
+      sni: off%2cjp%2cjp
+      type: hysteria2
+      up: ""
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_126"
+      name: "\U0001F1EF\U0001F1F5JP_140"
       network: tcp
       port: 11371
       server: 82.47.148.33
@@ -409,7 +473,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       xudp: true
     - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_127"
+      name: "\U0001F1EF\U0001F1F5JP_141"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: "19999"
       server: 149.88.103.207
@@ -417,7 +481,7 @@ proxies:
       udp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_128"
+      name: "\U0001F1EF\U0001F1F5JP_142"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -429,7 +493,7 @@ proxies:
       up: ""
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_129"
+      name: "\U0001F1EF\U0001F1F5JP_143"
       network: tcp
       port: 1270
       server: 82.47.148.8
@@ -440,9 +504,24 @@ proxies:
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1EF\U0001F1F5JP_144"
+      network: tcp
+      port: "2053"
+      reality-opts:
+        public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+        short-id: 4cec9735d61bb53e
+      server: node1.565651.xyz
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
+      xudp: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_130"
+      name: "\U0001F1EF\U0001F1F5JP_145"
       network: tcp
       port: 11371
       server: 82.47.148.15
@@ -453,24 +532,9 @@ proxies:
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       xudp: true
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_131"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
-        short-id: 4c9c63a5f4c30175
-      server: 96.62.214.20
-      servername: www.ubuntu.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: de992a29-f171-457c-9ef3-ee6c74c55097
-      xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_132"
+      name: "\U0001F1EF\U0001F1F5JP_146"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -482,7 +546,7 @@ proxies:
       up: ""
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_133"
+      name: "\U0001F1EF\U0001F1F5JP_147"
       obfs: ""
       obfs-password: ""
       password: u63SxILNwtrQZ7Y1ZrFaZfsA
@@ -492,9 +556,16 @@ proxies:
       sni: bing.com%2cjp
       type: hysteria2
       up: ""
+    - cipher: aes-256-gcm
+      name: "\U0001F1EF\U0001F1F5JP_148"
+      password: "123456"
+      port: "5555"
+      server: 8.209.197.190
+      type: ss
+      udp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_134"
+      name: "\U0001F1EF\U0001F1F5JP_149"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -506,7 +577,7 @@ proxies:
       up: ""
     - client-fingerprint: safari
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_135"
+      name: "\U0001F1EF\U0001F1F5JP_150"
       network: raw
       port: "443"
       reality-opts:
@@ -521,7 +592,7 @@ proxies:
       xudp: true
     - client-fingerprint: safari
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_136"
+      name: "\U0001F1EF\U0001F1F5JP_151"
       network: raw
       port: "443"
       reality-opts:
@@ -536,7 +607,7 @@ proxies:
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_137"
+      name: "\U0001F1EF\U0001F1F5JP_152"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -548,7 +619,7 @@ proxies:
       up: ""
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_138"
+      name: "\U0001F1EF\U0001F1F5JP_153"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -560,7 +631,7 @@ proxies:
       up: ""
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_139"
+      name: "\U0001F1EF\U0001F1F5JP_154"
       network: tcp
       port: "52014"
       reality-opts:
@@ -574,7 +645,7 @@ proxies:
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       xudp: true
     - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_140"
+      name: "\U0001F1EF\U0001F1F5JP_155"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: "19999"
       server: 163.8.44.18
@@ -582,7 +653,7 @@ proxies:
       udp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_141"
+      name: "\U0001F1EF\U0001F1F5JP_156"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -594,7 +665,7 @@ proxies:
       up: ""
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_142"
+      name: "\U0001F1EF\U0001F1F5JP_157"
       network: tcp
       port: 11371
       server: 136.176.200.15
@@ -605,16 +676,9 @@ proxies:
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       xudp: true
-    - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_143"
-      password: "123456"
-      port: "5555"
-      server: 8.216.0.168
-      type: ss
-      udp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_144"
+      name: "\U0001F1EF\U0001F1F5JP_158"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -624,16 +688,23 @@ proxies:
       sni: bing.com,jp,jp,jp
       type: hysteria2
       up: ""
-    - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_145"
-      password: "123456"
-      port: "5555"
-      server: 8.209.221.90
-      type: ss
+    - name: "\U0001F1EF\U0001F1F5JP_159"
+      network: ws
+      port: "21467"
+      server: 132.145.119.56
+      servername: 132.145.119.56
+      type: vless
       udp: true
+      uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
+      ws-opts:
+        headers:
+            Host: 132.145.119.56
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J700M Build/MMB29K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+        path: /
+      xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_146"
+      name: "\U0001F1EF\U0001F1F5JP_160"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -643,9 +714,22 @@ proxies:
       sni: off,jp
       type: hysteria2
       up: ""
+    - name: "\U0001F1EF\U0001F1F5JP_161"
+      network: ws
+      port: "21467"
+      server: 132.145.119.56
+      type: vless
+      udp: true
+      uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
+      ws-opts:
+        headers:
+            Host: ""
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.75 Safari/537.36
+        path: /
+      xudp: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_147"
+      name: "\U0001F1EF\U0001F1F5JP_162"
       network: raw
       port: 1270
       server: 136.176.200.8
@@ -658,7 +742,7 @@ proxies:
       xudp: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_148"
+      name: "\U0001F1EF\U0001F1F5JP_163"
       network: tcp
       port: 11371
       server: 82.47.148.24
@@ -671,7 +755,7 @@ proxies:
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_149"
+      name: "\U0001F1EF\U0001F1F5JP_164"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -682,7 +766,7 @@ proxies:
       type: hysteria2
       up: ""
     - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_150"
+      name: "\U0001F1EF\U0001F1F5JP_165"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: "19999"
       server: 136.176.200.18
@@ -690,7 +774,7 @@ proxies:
       udp: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_151"
+      name: "\U0001F1EF\U0001F1F5JP_166"
       network: tcp
       port: 1270
       server: 163.8.44.17
@@ -702,7 +786,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       xudp: true
     - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_152"
+      name: "\U0001F1EF\U0001F1F5JP_167"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: "19999"
       server: 82.47.148.18
@@ -710,7 +794,7 @@ proxies:
       udp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_153"
+      name: "\U0001F1EF\U0001F1F5JP_168"
       network: raw
       port: "443"
       reality-opts:
@@ -725,7 +809,7 @@ proxies:
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_154"
+      name: "\U0001F1EF\U0001F1F5JP_169"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -737,7 +821,19 @@ proxies:
       up: ""
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_155"
+      name: "\U0001F1EF\U0001F1F5JP_170"
+      obfs: ""
+      obfs-password: ""
+      password: u63SxILNwtrQZ7Y1ZrFaZfsA
+      port: "8443"
+      server: 8.211.175.236
+      skip-cert-verify: true
+      sni: off,jp,jp,jp
+      type: hysteria2
+      up: ""
+    - down: ""
+      fingerprint: ""
+      name: "\U0001F1EF\U0001F1F5JP_171"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -749,7 +845,7 @@ proxies:
       up: ""
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_156"
+      name: "\U0001F1EF\U0001F1F5JP_172"
       network: raw
       port: 11371
       server: 136.176.200.6
@@ -762,7 +858,7 @@ proxies:
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_157"
+      name: "\U0001F1EF\U0001F1F5JP_173"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -772,16 +868,28 @@ proxies:
       sni: bing.com%2cjp%2cjp%2cjp
       type: hysteria2
       up: ""
+    - down: ""
+      fingerprint: ""
+      name: "\U0001F1EF\U0001F1F5JP_174"
+      obfs: ""
+      obfs-password: ""
+      password: u63SxILNwtrQZ7Y1ZrFaZfsA
+      port: "8443"
+      server: 8.211.175.236
+      skip-cert-verify: true
+      sni: bing.com,jp
+      type: hysteria2
+      up: ""
     - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_158"
+      name: "\U0001F1EF\U0001F1F5JP_175"
       password: "123456"
       port: "5555"
-      server: 8.216.18.189
+      server: 8.209.253.213
       type: ss
       udp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_159"
+      name: "\U0001F1EF\U0001F1F5JP_176"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -793,7 +901,7 @@ proxies:
       up: ""
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_160"
+      name: "\U0001F1EF\U0001F1F5JP_177"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -805,7 +913,7 @@ proxies:
       up: ""
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_161"
+      name: "\U0001F1EF\U0001F1F5JP_178"
       network: tcp
       port: "443"
       reality-opts:
@@ -820,7 +928,7 @@ proxies:
       xudp: true
     - client-fingerprint: safari
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_162"
+      name: "\U0001F1EF\U0001F1F5JP_179"
       network: tcp
       port: "443"
       reality-opts:
@@ -833,8 +941,23 @@ proxies:
       udp: true
       uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
       xudp: true
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EF\U0001F1F5JP_180"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+        short-id: bd6f67b6b2152b45
+      server: fuji.etherhub.cc
+      servername: fuji.etherhub.cc
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+      xudp: true
     - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_163"
+      name: "\U0001F1EF\U0001F1F5JP_181"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: "19999"
       server: 82.47.148.9
@@ -842,7 +965,7 @@ proxies:
       udp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_164"
+      name: "\U0001F1EF\U0001F1F5JP_182"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -854,7 +977,7 @@ proxies:
       up: ""
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_165"
+      name: "\U0001F1EF\U0001F1F5JP_183"
       network: raw
       port: "443"
       reality-opts:
@@ -869,7 +992,7 @@ proxies:
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_166"
+      name: "\U0001F1EF\U0001F1F5JP_184"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -879,7 +1002,7 @@ proxies:
       sni: bing.com%252cjp
       type: hysteria2
       up: ""
-    - name: "\U0001F1EF\U0001F1F5JP_167"
+    - name: "\U0001F1EF\U0001F1F5JP_185"
       network: ws
       port: "52923"
       server: 140.245.91.236
@@ -889,12 +1012,12 @@ proxies:
       ws-opts:
         headers:
             Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
         path: /
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_168"
+      name: "\U0001F1EF\U0001F1F5JP_186"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -906,7 +1029,7 @@ proxies:
       up: ""
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_169"
+      name: "\U0001F1EF\U0001F1F5JP_187"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -918,7 +1041,7 @@ proxies:
       up: ""
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_170"
+      name: "\U0001F1EF\U0001F1F5JP_188"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -928,9 +1051,16 @@ proxies:
       sni: off%252525252cjp
       type: hysteria2
       up: ""
+    - name: "\U0001F1EF\U0001F1F5JP_189"
+      password: EGJDy5Kg
+      port: "42000"
+      server: 103.248.150.50
+      skip-cert-verify: true
+      type: socks5
+      username: paZFN3JA
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_171"
+      name: "\U0001F1EF\U0001F1F5JP_190"
       network: raw
       port: 1270
       server: 136.176.200.17
@@ -942,7 +1072,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       xudp: true
     - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_172"
+      name: "\U0001F1EF\U0001F1F5JP_191"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: "19999"
       server: 136.176.200.9
@@ -950,7 +1080,7 @@ proxies:
       udp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_173"
+      name: "\U0001F1EF\U0001F1F5JP_192"
       network: tcp
       port: "443"
       reality-opts:
@@ -965,7 +1095,7 @@ proxies:
       xudp: true
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_174"
+      name: "\U0001F1EF\U0001F1F5JP_193"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -977,7 +1107,7 @@ proxies:
       up: ""
     - down: ""
       fingerprint: ""
-      name: "\U0001F1EF\U0001F1F5JP_175"
+      name: "\U0001F1EF\U0001F1F5JP_194"
       obfs: ""
       obfs-password: ""
       password: oracle_hy2_pass_2026
@@ -987,118 +1117,60 @@ proxies:
       sni: bing.com%252cjp%252cjp
       type: hysteria2
       up: ""
-    - name: "\U0001F1EF\U0001F1F5JP_176"
-      password: J5rM2xL9
-      port: "42000"
-      server: 103.248.150.238
-      skip-cert-verify: true
-      type: socks5
-      username: tB4vN7qP
     - client-fingerprint: chrome
-      encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_177"
+      name: "\U0001F1EF\U0001F1F5JP_195"
       network: tcp
       port: "443"
       reality-opts:
-        public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
-        short-id: bd6f67b6b2152b45
-      server: 31.76.91.98
-      servername: fuji.etherhub.cc
+        public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
+        short-id: 4c9c63a5f4c30175
+      server: 96.62.214.20
+      servername: www.ubuntu.com
       tls: true
       type: vless
       udp: true
-      uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
-      xudp: true
-    - client-fingerprint: random
-      flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_178"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 82.47.148.16
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_179"
-      network: raw
-      port: "56697"
-      reality-opts:
-        public-key: jsr16BEVIstMHJsqLmXCXQt7dyf8o30Q9UaV2WbH3m8
-        short-id: ""
-      server: 8.211.150.75
-      servername: aws.amazon.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 1c6a4944-f1a2-4a16-93c8-1a92f9d18d44
-      xudp: true
-    - name: "\U0001F1EF\U0001F1F5JP_180"
-      network: ws
-      port: "21467"
-      server: 132.145.119.56
-      servername: 132.145.119.56
-      type: vless
-      udp: true
-      uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
-      ws-opts:
-        headers:
-            Host: 132.145.119.56
-            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
-        path: /
-      xudp: true
-    - name: "\U0001F1EF\U0001F1F5JP_181"
-      network: ws
-      port: "21467"
-      server: 132.145.119.56
-      type: vless
-      udp: true
-      uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
-      ws-opts:
-        headers:
-            Host: ""
-            User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
-        path: /
+      uuid: de992a29-f171-457c-9ef3-ee6c74c55097
       xudp: true
     - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_182"
+      name: "\U0001F1EF\U0001F1F5JP_196"
       password: "123456"
       port: "5555"
-      server: 8.209.236.164
+      server: 8.216.14.94
+      type: ss
+      udp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1EF\U0001F1F5JP_197"
+      network: tcp
+      port: "22"
+      reality-opts:
+        public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+        short-id: 814461672b42cf54
+      server: node2.565651.xyz
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 5fdf9447-06e8-46a9-9cd2-67e949f32f17
+      xudp: true
+    - cipher: aes-256-gcm
+      name: "\U0001F1EF\U0001F1F5JP_198"
+      password: "123456"
+      port: "5555"
+      server: 8.216.4.158
+      type: ss
+      udp: true
+    - cipher: aes-256-gcm
+      name: "\U0001F1EF\U0001F1F5JP_199"
+      password: "123456"
+      port: "5555"
+      server: 8.211.174.191
       type: ss
       udp: true
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_183"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
-        short-id: bd6f67b6b2152b45
-      server: fuji.etherhub.cc
-      servername: fuji.etherhub.cc
-      tls: true
-      type: vless
-      udp: true
-      uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
-      xudp: true
-    - cipher: aes-256-gcm
-      name: "\U0001F1EF\U0001F1F5JP_184"
-      password: "123456"
-      port: "5555"
-      server: 8.216.10.204
-      type: ss
-      udp: true
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: "\U0001F1EF\U0001F1F5JP_185"
+      name: "\U0001F1EF\U0001F1F5JP_200"
       network: raw
       port: "443"
       reality-opts:
@@ -1111,10 +1183,55 @@ proxies:
       udp: true
       uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
       xudp: true
-    - name: "\U0001F1EF\U0001F1F5JP_186"
-      password: EGJDy5Kg
-      port: "42000"
-      server: 103.248.150.50
+    - down: ""
+      fingerprint: ""
+      name: "\U0001F1EF\U0001F1F5JP_201"
+      obfs: ""
+      obfs-password: ""
+      password: u63SxILNwtrQZ7Y1ZrFaZfsA
+      port: "8443"
+      server: 8.211.175.236
       skip-cert-verify: true
-      type: socks5
-      username: paZFN3JA
+      sni: off,jp,jp
+      type: hysteria2
+      up: ""
+    - down: ""
+      fingerprint: ""
+      name: "\U0001F1EF\U0001F1F5JP_202"
+      obfs: ""
+      obfs-password: ""
+      password: u63SxILNwtrQZ7Y1ZrFaZfsA
+      port: "8443"
+      server: 8.211.175.236
+      skip-cert-verify: true
+      sni: 8.211.175.236
+      type: hysteria2
+      up: ""
+    - cipher: aes-256-gcm
+      name: "\U0001F1EF\U0001F1F5JP_203"
+      password: "123456"
+      port: "5555"
+      server: 8.211.131.30
+      type: ss
+      udp: true
+    - cipher: aes-256-gcm
+      name: "\U0001F1EF\U0001F1F5JP_204"
+      password: "123456"
+      port: "5555"
+      server: 8.216.0.168
+      type: ss
+      udp: true
+    - cipher: aes-256-gcm
+      name: "\U0001F1EF\U0001F1F5JP_205"
+      password: "123456"
+      port: "5555"
+      server: 8.209.221.90
+      type: ss
+      udp: true
+    - cipher: aes-256-gcm
+      name: "\U0001F1EF\U0001F1F5JP_206"
+      password: "123456"
+      port: "5555"
+      server: 8.216.8.185
+      type: ss
+      udp: true
